@@ -1,6 +1,19 @@
 # NHOM8 — Demo YOLO Object Detection (Flutter Android)
 
-Ứng dụng di động minh họa đề tài **YOLO / TensorFlow Detect Object** — nhận diện đa vật thể thời gian thực với mô hình **Ultralytics YOLOv8n (80 lớp COCO)** chạy trực tiếp trên thiết bị Android (*On-device · 0 byte gửi ra ngoài*).
+Ứng dụng di động **Flutter** minh họa đề tài **YOLO / TensorFlow Detect Object** — nhận diện đa vật thể thời gian thực bằng mô hình **Ultralytics YOLOv8n (80 lớp COCO)** chạy trực tiếp trên thiết bị Android (**On-device · `tflite_flutter` · 0 byte gửi ra ngoài**).
+
+---
+
+## Thành phần nộp bài (Nhóm 8)
+
+| STT | Nội dung | Đường dẫn |
+| :-: | :--- | :--- |
+| 1 | **Source code Flutter** | Toàn bộ mã nguồn trong thư mục [`lib/`](lib/), [`android/`](android/), [`assets/`](assets/), [`test/`](test/) |
+| 2 | **Slide thuyết trình** | [`docs/Nhom 8 yolo.pdf`](docs/Nhom%208%20yolo.pdf) |
+| 3 | **Tài liệu hướng dẫn** | [`docs/Tai_lieu_huong_dan_nhom8.md`](docs/Tai_lieu_huong_dan_nhom8.md) · [`docs/Tai_lieu_huong_dan_nhom8.pdf`](docs/Tai_lieu_huong_dan_nhom8.pdf) · [`docs/Tai_lieu_huong_dan_nhom8.docx`](docs/Tai_lieu_huong_dan_nhom8.docx) |
+| 4 | **Video Demo trên YouTube** | 👉 [**Xem Video Demo tại đây**](https://www.youtube.com/shorts/idcaQKlGgEo) |
+
+---
 
 ## Chức năng chính
 - **Camera trực tiếp (Real-time):** Quét luồng camera trước/sau theo thời gian thực, vẽ nhiều khung bao màu sắc theo từng lớp vật thể + nhãn song ngữ Việt/Anh + % độ tin cậy + FPS/ms.
